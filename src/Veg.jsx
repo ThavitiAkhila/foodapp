@@ -1,0 +1,94 @@
+
+import React from "react";
+import "./Veg.css";
+import { useDispatch } from "react-redux";
+import { addToCart } from "./CartSlice";
+
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+
+function Veg() {
+
+  const dispatch = useDispatch();
+
+  const foodItems = [
+    {
+      id: 1,
+      name: "Veg Biryani",
+      price: 180,
+      image: "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=400"
+    },
+    {
+      id: 2,
+      name: "Masala Dosa",
+      price: 90,
+      image: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=400"
+    },
+    {
+      id: 3,
+      name: "Paneer Butter Masala",
+      price: 190,
+      image: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400"
+    },
+    {
+      id: 4,
+      name: "Veg Fried Rice",
+      price: 150,
+      image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400"
+    },
+    {
+      id: 5,
+      name: "Idli Sambar",
+      price: 70,
+      image: "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400"
+    },
+    {
+      id: 6,
+      name: "Veg Pizza",
+      price: 250,
+      image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400"
+    }
+  ];
+
+  return (
+    <div className="veg-page">
+
+      <ToastContainer position="top-center" autoClose={5000} />
+
+      <h1>Our Veg Menu</h1>
+      <p>Choose Your Favourite Food</p>
+
+      <div className="veg-container">
+
+        {foodItems.map((item) => (
+
+          <div className="veg-card" key={item.id}>
+
+            <img src={item.image} alt={item.name} />
+
+            <h3>{item.name}</h3>
+
+            <h4>₹{item.price}</h4>
+
+            <button
+              onClick={() => {
+                dispatch(addToCart(item));
+                toast.success(item.name + " added to cart successfully!");
+              }}
+            >
+              Add to Cart
+            </button>
+
+
+
+          </div>
+
+        ))}
+
+      </div>
+
+    </div>
+  );
+}
+
+export default Veg;

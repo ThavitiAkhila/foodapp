@@ -1,0 +1,83 @@
+
+.nonveg-page {
+  text-align: center;
+  padding: 30px;
+  background-color: #fff5f0;
+}
+
+.nonveg-page h1 {
+  color: darkred;
+  font-size: 35px;
+}
+
+.nonveg-page p {
+  color: #555;
+  font-size: 18px;
+}
+
+.nonveg-page input {
+  padding: 12px;
+  width: 250px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  margin: 20px;
+}
+
+.nonveg-categories {
+  margin: 20px;
+}
+
+.nonveg-categories button {
+  padding: 10px 18px;
+  margin: 5px;
+  background-color: darkred;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nonveg-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.nonveg-card {
+  width: 250px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px gray;
+}
+
+.nonveg-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.nonveg-card h3 {
+  color: black;
+}
+
+.nonveg-card h4 {
+  color: darkred;
+  font-size: 20px;
+}
+
+.nonveg-card button {
+  background-color: darkred;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nonveg-card button:hover {
+  background-color: red;
+}

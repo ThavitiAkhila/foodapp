@@ -1,0 +1,74 @@
+
+import React from "react";
+import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
+
+import Home from "./Home";
+import Veg from "./Veg";
+import NonVeg from "./NonVeg";
+import AboutUs from "./AboutUs";
+import Cart from "./Cart";
+
+import { useSelector } from "react-redux";
+import "./App.css";
+
+function App() {
+
+  const cartItems = useSelector(
+    (state) => state.cart
+  );
+
+  return (
+    <BrowserRouter>
+
+      <div className="app">
+
+        {/* Navbar */}
+        <nav className="navbar">
+
+          <Link to="/home" className="logo">
+            🍽️ A1Kitchens
+          </Link>
+
+          <div className="nav-links">
+
+            <Link to="/home">Home</Link>
+            <Link to="/veg">Veg</Link>
+            <Link to="/nonveg">Non-Veg</Link>
+            <Link to="/aboutus">About Us</Link>
+            <Link to="/cart">Cart ({cartItems.length})</Link>
+
+          </div>
+
+        </nav>
+
+        {/* Pages */}
+        <div className="main">
+
+          <Routes>
+            <Route path="/home" element={<Home />} />
+            <Route path="/veg" element={<Veg />} />
+            <Route path="/nonveg" element={<NonVeg />} />
+            <Route path="/aboutus" element={<AboutUs />} />
+            <Route path="/cart" element={<Cart />} />
+          </Routes>
+
+        </div>
+
+        {/* Footer */}
+        <footer className="footer">
+
+          <h3>🍽️ A1Kitchens</h3>
+
+          <p>Delicious Food, Happy Moments!</p>
+
+          <p>© 2026 A1Kitchens. All Rights Reserved.</p>
+
+        </footer>
+
+      </div>
+
+    </BrowserRouter>
+  );
+}
+
+export default App;
