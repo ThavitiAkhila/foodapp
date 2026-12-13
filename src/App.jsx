@@ -1,6 +1,12 @@
 
 import React from "react";
-import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
+import {
+  BrowserRouter,
+  Link,
+  Route,
+  Routes,
+  Navigate
+} from "react-router-dom";
 
 import Home from "./Home";
 import Veg from "./Veg";
@@ -14,7 +20,7 @@ import "./App.css";
 function App() {
 
   const cartItems = useSelector(
-    (state) => state.cart
+    (state) => state.cart || []
   );
 
   return (
@@ -32,24 +38,42 @@ function App() {
           <div className="nav-links">
 
             <Link to="/home">Home</Link>
+
             <Link to="/veg">Veg</Link>
+
             <Link to="/nonveg">Non-Veg</Link>
+
             <Link to="/aboutus">About Us</Link>
-            <Link to="/cart">Cart ({cartItems.length})</Link>
+
+            <Link to="/cart">
+              Cart ({cartItems.length})
+            </Link>
 
           </div>
 
         </nav>
 
-        {/* Pages */}
+        {/* Main Pages */}
         <div className="main">
 
           <Routes>
+
+            {/* Default Home Page */}
+            <Route path="/" element={<Home />} />
+
             <Route path="/home" element={<Home />} />
+
             <Route path="/veg" element={<Veg />} />
+
             <Route path="/nonveg" element={<NonVeg />} />
+
             <Route path="/aboutus" element={<AboutUs />} />
+
             <Route path="/cart" element={<Cart />} />
+
+            {/* Redirect unknown URLs */}
+            <Route path="*" element={<Navigate to="/home" replace />} />
+
           </Routes>
 
         </div>
