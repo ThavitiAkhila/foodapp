@@ -99,40 +99,7 @@ function Home() {
         <button onClick={() => navigate("/veg")}>Order Now</button>
       </section>
 
-      {/* Popular Food */}
-      <section className="section">
-        <h2>Popular Foods</h2>
 
-        <div className="filters">
-          <button onClick={() => setFilter("All")}>All</button>
-          <button onClick={() => setFilter("Veg")}>Veg</button>
-          <button onClick={() => setFilter("Non-Veg")}>Non-Veg</button>
-        </div>
-
-        <div className="food-grid">
-          {filteredFoods.length > 0 ? (
-            filteredFoods.map((food) => (
-              <div className="food-card" key={food.id}>
-                <img src={food.image} alt={food.name} />
-
-                <h3>{food.name}</h3>
-                <p>{food.category}</p>
-                <h4>₹{food.price}</h4>
-
-                <button
-                  onClick={() =>
-                    navigate(food.category === "Veg" ? "/veg" : "/nonveg")
-                  }
-                >
-                  Order Now
-                </button>
-              </div>
-            ))
-          ) : (
-            <p>No food found!</p>
-          )}
-        </div>
-      </section>
 
       {/* Why Choose Us */}
       <section className="section">
