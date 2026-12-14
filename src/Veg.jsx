@@ -2,7 +2,7 @@
 import React from "react";
 import "./Veg.css";
 import { useDispatch } from "react-redux";
-import { addToCart } from "./CartSlice";
+import { addToCart, decrementCart, incrementCart } from "./CartSlice";
 
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -78,6 +78,7 @@ function Veg() {
             >
               Add to Cart
             </button>
+            
 
 
 
