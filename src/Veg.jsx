@@ -53,7 +53,7 @@ function Veg() {
   return (
     <div className="veg-page">
 
-      <ToastContainer position="top-center" autoClose={5000} />
+      <ToastContainer position="top-right" autoClose={5000} />
 
       <h1>Our Veg Menu</h1>
       <p>Choose Your Favourite Food</p>

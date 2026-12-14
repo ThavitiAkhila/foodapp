@@ -72,7 +72,7 @@ function NonVeg() {
   return (
     <div className="nonveg-page">
 
-      <ToastContainer position="top-center" autoClose={3000} />
+      <ToastContainer position="top-right" autoClose={5000} />
 
       <h1>Our Non-Veg Menu</h1>
       <p>Choose Your Favourite Food</p>

@@ -22,11 +22,14 @@ const cartSlice = createSlice({
                 });
             }
         },
-        removeFromCart: (state,action) => {
-            return state.filter(
-                (item) => item.id !== action.payload
-            );
-        }
+        removeFromCart: (state, action) => {
+      let itemindex = state.findIndex(
+        (item) => item.name === action.payload.name
+      );
+      if (itemindex != -1) {
+        state.splice(itemindex, 1);
+      }
+    }
     }
 });
 
