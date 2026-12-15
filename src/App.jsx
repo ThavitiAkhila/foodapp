@@ -16,6 +16,8 @@ import Cart from "./Cart";
 
 import { useSelector } from "react-redux";
 import "./App.css";
+import Dessert from "./Dessert";
+import Pickles from "./Pickles";
 
 function App() {
 
@@ -43,7 +45,13 @@ function App() {
 
             <Link to="/nonveg">Non-Veg</Link>
 
+            <Link to="/pickles">Pickles</Link>
+
+            <Link to="dessert">Dessert</Link>
+
             <Link to="/aboutus">About Us</Link>
+            
+            
 
             <Link to="/cart">
               Cart ({cartItems.length})
@@ -67,9 +75,15 @@ function App() {
 
             <Route path="/nonveg" element={<NonVeg />} />
 
+            <Route path="/pickles" element={<Pickles />} />
+
+            <Route path="/dessert" element={<Dessert/>} />
+
             <Route path="/aboutus" element={<AboutUs />} />
 
             <Route path="/cart" element={<Cart />} />
+
+            
 
             {/* Redirect unknown URLs */}
             <Route path="*" element={<Navigate to="/home" replace />} />

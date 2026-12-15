@@ -47,7 +47,32 @@ function Veg() {
       name: "Veg Pizza",
       price: 250,
       image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400"
+    },
+    {
+    id: 7,
+    name: "Palak Paneer",
+    price: 190,
+    image: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400"
+    },
+    {
+    id: 8,
+    name: "Veg Manchurian",
+    price: 140,
+    image: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400"
+    },
+    {
+      id: 13,
+    name: "Mushroom Masala",
+    price: 190,
+    image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400"
+    },
+    {
+    id: 10,
+    name: "Veg Noodles",
+    price: 120,
+    image: "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400"
     }
+    
   ];
 
   return (

@@ -57,6 +57,30 @@ function NonVeg() {
       category: "Egg",
       price: 130,
       image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400"
+    },
+    {
+    id: 7,
+    name: "Fish Curry",
+    price: 220,
+    image: "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=400"
+    },
+    {
+    id: 8,
+    name: "Fish Fry",
+    price: 200,
+    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400"
+    },
+    {
+    id: 9,
+    name: "Chicken Momos",
+    price: 140,
+    image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400"
+    },
+    {
+    id: 10,
+    name: "Chilli Chicken",
+    price: 190,
+    image: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400"
     }
   ];
 

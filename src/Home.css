@@ -9,7 +9,7 @@
 .home {
   display: block;
   width: 100%;
-  min-height: 500px;
+  min-height: 100vh;
   padding-bottom: 40px;
   background: #ffffff;
   color: #222222;
@@ -81,6 +81,7 @@
 /* COMMON SECTIONS */
 .section {
   display: block;
+  width: 100%;
   padding: 35px;
   text-align: center;
 }

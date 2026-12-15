@@ -87,8 +87,8 @@ function Home() {
         <div className="category-grid">
           <div onClick={() => navigate("/veg")}>🥗 <h3>Veg</h3></div>
           <div onClick={() => navigate("/nonveg")}>🍗 <h3>Non-Veg</h3></div>
-          <div onClick={() => navigate("/veg")}>🍕 <h3>Pizza</h3></div>
-          <div onClick={() => navigate("/nonveg")}>🍔 <h3>Burgers</h3></div>
+          <div onClick={() => navigate("/pickles")}>🥗<h3>Pickles</h3></div>
+          <div onClick={() => navigate("/dessert")}>🍰<h3>Dessert</h3></div>
         </div>
       </section>
 
