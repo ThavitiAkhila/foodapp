@@ -4,9 +4,13 @@ import { useSelector, useDispatch } from "react-redux";
 import { clearCart, decrementCart, incrementCart, removeFromCart } from "./CartSlice";
 import "./Cart.css";
 import { toast, ToastContainer } from "react-toastify";
+import {QRCode} from "react-qr-code";
 
 function Cart() {
   let cartItems = useSelector((globalState) => globalState.cart);
+
+  let totalAmount = cartItems.reduce( (total, item)=> total + (item.price * item.quantity), 0);
+
   let dispatch = useDispatch();
 
   return (
@@ -48,10 +52,12 @@ function Cart() {
 
 
             
-
+            
           </div>
         ))
       )}
+      <h1>The total Amount {totalAmount} </h1>
+      <QRCode value = {`upi://pay?pa=7337086109@ybl&pn=A1Kitchens&am=${totalAmount.toFixed(2)}&cu=INR`} />
     </div>
   );
 }
