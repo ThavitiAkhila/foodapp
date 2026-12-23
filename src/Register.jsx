@@ -1,6 +1,7 @@
 import React from "react";
 import { useForm } from "react-hook-form";
 import { useNavigate } from "react-router-dom";
+import "./Register.css";
 
 function Register() {
   const { register, handleSubmit, reset } = useForm();//register is used to combine all user registaions into single object
