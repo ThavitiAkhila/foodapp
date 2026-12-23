@@ -18,15 +18,26 @@ import { useSelector } from "react-redux";
 import "./App.css";
 import Dessert from "./Dessert";
 import Pickles from "./Pickles";
+import Register from "./Register";
+import Login from "./Login";
 
-function App() {
+function App() { //app is a component 
 
-  const cartItems = useSelector(
+  const cartItems = useSelector( // use selector used to access the items from the cart,if there is no element means cart is intially empty
     (state) => state.cart || []
   );
+  let user = JSON.parse(localStorage.getItem("loggedInUser")); //here parse used to json to js beacuse it undersatamd the js only
+
+  let logoutLogics = () =>{
+     // Remove logged in user
+    localStorage.removeItem("loggedInUser");
+
+    // Refresh page
+    window.location.reload();
+  }
 
   return (
-    <BrowserRouter>
+    <BrowserRouter> 
 
       <div className="app">
 
@@ -50,7 +61,19 @@ function App() {
             <Link to="dessert">Dessert</Link>
 
             <Link to="/aboutus">About Us</Link>
-            
+
+            <Link to="/register">Register</Link>
+
+            {user ? (
+              <>
+                <span>Welcome {user.email.substring(0,user.email.indexOf("@"))}</span>
+		           <button onClick={logoutLogics}>Logout</button>
+               </>
+            ): (
+            <Link to="/login" className="nav-link">
+              <span>Login</span>
+            </Link>
+            )}
             
 
             <Link to="/cart">
@@ -67,7 +90,7 @@ function App() {
           <Routes>
 
             {/* Default Home Page */}
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<Home />} />  
 
             <Route path="/home" element={<Home />} />
 
@@ -82,6 +105,10 @@ function App() {
             <Route path="/aboutus" element={<AboutUs />} />
 
             <Route path="/cart" element={<Cart />} />
+
+            <Route path="/register" element={<Register />} />
+
+            <Route path="/login" element={<Login />} />
 
             
 

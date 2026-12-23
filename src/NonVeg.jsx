@@ -8,12 +8,12 @@ import { addToCart } from "./CartSlice";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
-function NonVeg() {
+function NonVeg() { // nonveg is a componet 
 
-  const dispatch = useDispatch();
+  const dispatch = useDispatch(); // update the cart
 
-  const [search, setSearch] = useState("");
-  const [category, setCategory] = useState("All");
+  const [search, setSearch] = useState(""); //search for item,setsearch means search for particular item
+  const [category, setCategory] = useState("All"); //search for caterory ,and search for partivular category
 
   const foodItems = [
     {
@@ -86,7 +86,7 @@ function NonVeg() {
 
   const categories = ["All", "Chicken", "Mutton", "Seafood", "Egg", "Fast Food"];
 
-  const filteredItems = foodItems.filter((item) => {
+  const filteredItems = foodItems.filter((item) => { // filter is used to filter items from fooditme
     return (
       item.name.toLowerCase().includes(search.toLowerCase()) &&
       (category === "All" || item.category === category)
@@ -96,15 +96,15 @@ function NonVeg() {
   return (
     <div className="nonveg-page">
 
-      <ToastContainer position="top-right" autoClose={5000} />
+      <ToastContainer position="top-right" autoClose={5000} /> {/*toast container is ussed to popup messages and close by 5 sec */}
 
       <h1>Our Non-Veg Menu</h1>
       <p>Choose Your Favourite Food</p>
 
       <div className="nonveg-categories">
-        {categories.map((item) => (
-          <button
-            onClick={() => setCategory(item)}
+        {categories.map((item) => ( // map is used to go to evry elemnt perform onclick nd search for item 
+           <button
+            onClick={() => setCategory(item)} //set category used to update the category
             key={item}
           >
             {item}
@@ -116,9 +116,9 @@ function NonVeg() {
 
         {filteredItems.map((item) => (
 
-          <div className="nonveg-card" key={item.id}>
+          <div className="nonveg-card" key={item.id}>{/*here displaying th item id */}
 
-            <img src={item.image} alt={item.name} />
+            <img src={item.image} alt={item.name} />{/*here displaying th item name */}
 
             <h3>{item.name}</h3>
 
@@ -129,11 +129,11 @@ function NonVeg() {
             <button
               onClick={() => {
                 dispatch(addToCart(item));
-                toast.success(item.name + " added to cart successfully!");
+                toast.success(item.name + " added to cart successfully!");//here when user click on buttton onclik evet is triggered using dispatch hook and addthe item into cart
               }}
             >
               Add To Cart
-            </button>
+            </button> 
 
           </div>
 

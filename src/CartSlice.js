@@ -1,14 +1,14 @@
 
 import { createSlice } from '@reduxjs/toolkit';
 
-const cartSlice = createSlice({
+const cartSlice = createSlice({ 
     name: 'cartSlice',
-    initialState: [],
+    initialState: [], //intial state is empty
 
     reducers: {
-        addToCart: (state, action) => {
+        addToCart: (state, action) => { // here state mens exsisting state and action menas user actions
 
-            let item = state.find(
+            let item = state.find( // checking exsisting element with user element if match increase the count else push the item
                 (item) => item.id === action.payload.id
             );
 
@@ -22,7 +22,7 @@ const cartSlice = createSlice({
                 });
             }
         },
-        removeFromCart: (state, action) => {
+        removeFromCart: (state, action) => { // remove cart logic 
       let itemindex = state.findIndex(
         (item) => item.name === action.payload.name
       );
@@ -30,7 +30,7 @@ const cartSlice = createSlice({
         state.splice(itemindex, 1);
       }
     },
-       incrementCart: (state, action) => {
+       incrementCart: (state, action) => { //increment logic
       let itemindex = state.findIndex(
         (item) => item.name === action.payload.name
       );
@@ -39,14 +39,14 @@ const cartSlice = createSlice({
        state[itemindex].quantity += 1;
       }
     },
-       decrementCart: (state, action) => {
+       decrementCart: (state, action) => { // decrement logic
         let itemindex = state.findIndex(
             (item) => item.name === action.payload.name
         );
         if (itemindex !== -1) {
             if (state[itemindex].quantity > 1) {
                 state[itemindex].quantity -= 1;
-            }
+            } 
         }
     },
     clearCart: (state) => (
@@ -56,7 +56,7 @@ const cartSlice = createSlice({
 });
 
 // Export function
-export const { addToCart,removeFromCart,incrementCart,decrementCart,clearCart} = cartSlice.actions;
+export const { addToCart,removeFromCart,incrementCart,decrementCart,clearCart} = cartSlice.actions; //here export the cart actions
 
 // Export slice
 export default cartSlice.reducer;

@@ -7,9 +7,9 @@ import { addToCart, decrementCart, incrementCart } from "./CartSlice";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
-function Veg() {
-
-  const dispatch = useDispatch();
+function Veg() { //here veg component is taken
+ 
+  const dispatch = useDispatch(); // dispatch used to update the cart items 
 
   const foodItems = [
     {
@@ -75,30 +75,30 @@ function Veg() {
     
   ];
 
-  return (
+  return ( //return used to return the whatever content present that is displayed
     <div className="veg-page">
 
-      <ToastContainer position="top-right" autoClose={5000} />
+      <ToastContainer position="top-right" autoClose={5000} /> {/*toastcontainer is used to display the pop up messgaes */}
 
       <h1>Our Veg Menu</h1>
       <p>Choose Your Favourite Food</p>
 
-      <div className="veg-container">
+      <div className="veg-container"> {/* div is a main class container*/}
 
-        {foodItems.map((item) => (
+        {foodItems.map((item) => (  
 
-          <div className="veg-card" key={item.id}>
+          <div className="veg-card" key={item.id}> {/*here displaying th item id */}
 
-            <img src={item.image} alt={item.name} />
+            <img src={item.image} alt={item.name} /> {/*here displaying th item name */}
 
-            <h3>{item.name}</h3>
+            <h3>{item.name}</h3> 
 
             <h4>₹{item.price}</h4>
 
             <button
               onClick={() => {
                 dispatch(addToCart(item));
-                toast.success(item.name + " added to cart successfully!");
+                toast.success(item.name + " added to cart successfully!"); // here when user click on buttton onclik evet is triggered using dispatch hook and addthe item into cart
               }}
             >
               Add to Cart

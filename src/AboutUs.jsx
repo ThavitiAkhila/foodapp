@@ -3,8 +3,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./AboutUs.css";
 
-function AboutUs() {
-
+function AboutUs() {  
+ 
   return (
     <div className="about-page">
 
@@ -13,7 +13,7 @@ function AboutUs() {
       <img
         src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800"
         alt="Food"
-      />
+      /> {/*used to display the image on the screen */}
 
       <h2>Welcome to Foodie Hub!</h2>
 
@@ -33,8 +33,8 @@ function AboutUs() {
 
       <div className="about-container">
 
-        <div className="about-card">
-          <h3>🥗 Fresh Food</h3>
+        <div className="about-card"> {/*div is a main class container*/}
+          <h3>🥗 Fresh Food</h3> {/*here h is used for headings and p is for paragraphs */}
           <p>We provide fresh and tasty food.</p>
         </div>
 
@@ -71,7 +71,7 @@ function AboutUs() {
 
       <Link to="/veg" className="about-btn">
         Explore Our Food
-      </Link>
+      </Link> {/*used to navigate */}
 
     </div>
   );

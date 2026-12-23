@@ -9,7 +9,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 function Dessert() {
 
-  const dispatch = useDispatch();
+  const dispatch = useDispatch(); //dispatch is used to update the items in the cart
 
   const foodItems = [
     {
@@ -107,7 +107,7 @@ function Dessert() {
   return (
     <div className="dessert-page">
 
-      <ToastContainer position="top-right" autoClose={5000} />
+      <ToastContainer position="top-right" autoClose={5000} />{/*toastcontainer is used to display the pop up messgaes */}
 
       <h1>Our Dessert Menu</h1>
       <p>Enjoy Your Favourite Desserts</p>
@@ -131,7 +131,7 @@ function Dessert() {
               }}
             >
               Add to Cart
-            </button>
+            </button>{/*here when user click on buttton onclik evet is triggered using dispatch hook and addthe item into cart*/}
 
           </div>
 
@@ -143,4 +143,4 @@ function Dessert() {
   );
 }
 
-export default Dessert;
+export default Dessert; //export the desser then only coponents can import and use it

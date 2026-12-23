@@ -3,13 +3,15 @@ import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./Home.css";
 
-function Home() {
-  const navigate = useNavigate();
+function Home() {   //here home is a reusable component
+  const navigate = useNavigate(); //navigate is used to move form one page to another page.
 
-  const [search, setSearch] = useState("");
-  const [filter, setFilter] = useState("All");
+  const [search, setSearch] = useState(""); //here two variables are taken search is used to search for element and setsearch means find for particular element intially empty
+  //usestate is used to update the ui
+  const [filter, setFilter] = useState("All"); //here 2 variables are taken here filter is used to filter the element ,setfilter means filter the particular element.
 
-  const foods = [
+
+  const foods = [ //some food items are taken
     {
       id: 1,
       name: "Chicken Biryani",
@@ -54,17 +56,16 @@ function Home() {
     }
   ];
 
-  const filteredFoods = foods.filter((food) => {
-    return (
+  const filteredFoods = foods.filter((food) => {  //here filter is used to filter the food from foods
+    return ( // return used to display the context whatever present inside it
       food.name.toLowerCase().includes(search.toLowerCase()) &&
-      (filter === "All" || food.category === filter)
+      (filter === "All" || food.category === filter) // includes used to check the item present in the food items and retuen if present.
     );
   });
 
   return (
-    <div className="home">
-
-      {/* Banner */}
+    <div className="home"> 
+      {/* Banner */} 
       <section className="banner">
         <div>
           <h1>Good Food. Good Mood!</h1>
@@ -113,8 +114,8 @@ function Home() {
         </div>
       </section>
 
-    </div>
+    </div> // div is a main class container.
   );
 }
 
-export default Home;
+export default Home;  //here export the home then only another component can be import and access it 

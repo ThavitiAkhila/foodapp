@@ -9,7 +9,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 function Pickles() {
 
-  const dispatch = useDispatch();
+  const dispatch = useDispatch(); //dispatch used to update the cart itmes
 
   const foodItems = [
     {
@@ -77,7 +77,7 @@ function Pickles() {
   return (
     <div className="pickles-page">
 
-      <ToastContainer position="top-right" autoClose={5000} />
+      <ToastContainer position="top-right" autoClose={5000} />{/*toastcontainer is used to display the pop up messgaes */}
 
       <h1>Our Pickles Menu</h1>
       <p>Enjoy Traditional and Spicy Pickles</p>
@@ -97,7 +97,7 @@ function Pickles() {
             <button
               onClick={() => {
                 dispatch(addToCart(item));
-                toast.success(item.name + " added to cart successfully!");
+                toast.success(item.name + " added to cart successfully!");// here when user click on buttton onclik evet is triggered using dispatch hook and addthe item into cart
               }}
             >
               Add to Cart
