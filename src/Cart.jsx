@@ -9,7 +9,7 @@ import {
   removeFromCart
 } from "./CartSlice";
 
-import { applyCupon } from "./CuponSlice";
+
 
 import "./Cart.css";
 
@@ -19,6 +19,7 @@ import "react-toastify/dist/ReactToastify.css";
 import { QRCode } from "react-qr-code";
 import emailjs from "@emailjs/browser";
 import Swal from "sweetalert2";
+import { applyCupon } from "./cuponSlice";
 
 // Balloon Animation Function
 const startBalloonAnimation = () => {
