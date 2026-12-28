@@ -11,6 +11,7 @@
   margin-bottom: 30px;
 }
 
+/* Cart Items */
 .cart-item {
   background-color: white;
   width: 350px;
@@ -37,4 +38,88 @@
 
 .cart-item button:hover {
   background-color: darkred;
+}
+
+/* Coupon Section */
+.coupon-section {
+  background-color: white;
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px gray;
+}
+
+.coupon-section input {
+  padding: 10px;
+  width: 90%;
+  margin: 10px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.coupon-section button {
+  background-color: green;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Coupon Success */
+.coupon-success {
+  background-color: #e8ffe8;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+/* Bill Details */
+.bill-section {
+  background-color: white;
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px gray;
+  text-align: left;
+}
+
+.bill-section h2 {
+  text-align: center;
+  color: darkgreen;
+}
+
+.bill-section h3 {
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+/* Email Section */
+.email-section {
+  margin: 20px;
+}
+
+.email-section input {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+/* QR Code */
+.cart-container svg {
+  margin: 15px;
+}
+
+/* Main Buttons */
+.cart-container > button {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 10px;
+  cursor: pointer;
 }

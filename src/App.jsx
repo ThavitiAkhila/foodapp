@@ -64,6 +64,7 @@ function App() { //app is a component
 
             <Link to="/register">Register</Link>
 
+
             {user ? (
               <>
                 <span>Welcome {user.email.substring(0,user.email.indexOf("@"))}</span>
@@ -74,6 +75,8 @@ function App() { //app is a component
               <span>Login</span>
             </Link>
             )}
+
+            
             
 
             <Link to="/cart">
@@ -109,6 +112,8 @@ function App() { //app is a component
             <Route path="/register" element={<Register />} />
 
             <Route path="/login" element={<Login />} />
+
+            
 
             
 

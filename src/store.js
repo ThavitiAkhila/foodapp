@@ -1,12 +1,19 @@
 
-import { configureStore } from '@reduxjs/toolkit';
+import { configureStore } from "@reduxjs/toolkit";
 
-import cartReducer from './CartSlice';
+import cartReducer from "./CartSlice";
+import cuponReducer from "./cuponSlice";
 
-const store = configureStore({ // configure the store 
-    reducer: { //store contains the reducers and the global state 
-        cart: cartReducer //cart is a global state
+const store = configureStore({
+
+    reducer: {
+
+        cart: cartReducer,
+
+        cuponDetails: cuponReducer
+
     }
+
 });
 
 export default store;
