@@ -20,6 +20,7 @@ import Swal from "sweetalert2";
 import confetti from "canvas-confetti";
 import { applyCupon } from "./cuponSlice";
 
+
 function Cart() {
 
   const dispatch = useDispatch();
