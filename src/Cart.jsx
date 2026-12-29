@@ -9,7 +9,7 @@ import {
   removeFromCart
 } from "./CartSlice";
 
-import { applyCupon } from "./CuponSlice";
+
 
 import "./Cart.css";
 
@@ -18,6 +18,7 @@ import { QRCode } from "react-qr-code";
 import emailjs from "@emailjs/browser";
 import Swal from "sweetalert2";
 import confetti from "canvas-confetti";
+import { applyCupon } from "./cuponSlice";
 
 function Cart() {
 
